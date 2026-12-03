@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+   <header>
+    <h1>🪼⋆｡𖦹°🫧⋆.ೃ࿔*:･ Kalkulator Dhiaz 🪼⋆｡𖦹°🫧⋆.ೃ࿔*:･</h1>
+   </header>
+
+    <main class="wadah">
+        <section class="kalkulator" aria-label="Kalkulator">
+            <div class="layar" aria-live="polite">
+                <div id="layar-ekspresi" class="ekspresi"></div>
+                <div id="layar-utama" class="angka-utama">0</div>
+            </div>
+        <div id="tombol-grid" class="tombol-grid">
+            <button class="btn fungsi" data-aksi="clear">C</button>
+            <button class="btn fungsi" data-aksi="hapus" aria-label="Hapus satu digit">⌫</button>
+            <button class="btn fungsi" data-aksi="persen">%</button>
+            <button class="btn operator" data-operator="/">÷</button>
+
+            <button class="btn" data-angka="7">7</button>
+            <button class="btn" data-angka="8">8</button>
+            <button class="btn" data-angka="9">9</button>
+            <button class="btn operator" data-operator="*">×</button>
+
+            <button class="btn" data-angka="4">4</button>
+            <button class="btn" data-angka="5">5</button>
+            <button class="btn" data-angka="6">6</button>
+            <button class="btn operator" data-operator="-">−</button>
+
+            <button class="btn" data-angka="1">1</button>
+            <button class="btn" data-angka="2">2</button>
+            <button class="btn" data-angka="3">3</button>
+            <button class="btn operator" data-operator="+">+</button>
+
+            <button class="btn lebar" data-angka="0">0</button>
+            <button class="btn" data-aksi="desimal">.</button>
+            <button class="btn sama-dengan" data-aksi="hitung">=</button>
+        </div>
+        </section>
+
+        <section class="panel-riwayat" aria-label="Riwayat perhitungan">
+            <div class="riwayat-header">
+                <h2>Riwayat</h2>
+                <button id="btn-hapus-riwayat" class="btn-kecil">Hapus</button>
+            </div>
+            <ul id="daftar-riwayat"></ul>
+        </section>
+    </main>
+<footer>
+    <div class="h1">
+        <h4> &copy; 2026 Kalkulator By Dhiaz ☠︎︎ 𝐀𝟕x Keep Counting!</h4>
+    </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
